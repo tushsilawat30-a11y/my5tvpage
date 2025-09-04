@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How to Activate My5 on Your TV (Simple Guide) – my5.tv/activate</title>
+  <meta name="description" content="Simple, step-by-step guide to activate My5 on your TV using my5.tv/activate. Includes quick checklist, device-by-device steps, FAQs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#009cde" />
+  <style>
+    :root {
+      --bg: #f4f7fa;
+      --panel: #ffffff;
+      --panel-2: #eef2f6;
+      --text: #1a1a1a;
+      --muted: #555;
+      --accent: #009cde;     /* My5 official blue */
+      --accent-2: #ffd700;   /* Bright yellow accent */
+      --shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+      --radius: 12px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1a1c1e;
+        --panel: #26292b;
+        --panel-2: #2f3234;
+        --text: #e1e1e1;
+        --muted: #aaa;
+        --accent: #009cde;
+        --accent-2: #ffd700;
+        --shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      scroll-behavior: smooth;
+      font-family: Inter, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: var(--panel);
+      border-bottom: 1px solid #ccc;
+      z-index: 1000;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      padding: 10px 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+    }
+    .brand-badge {
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      background: var(--accent);
+      display: grid;
+      place-items: center;
+      margin-right: 8px;
+    }
+    .brand-badge svg { fill: #fff; }
+
+    .menu {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+    .menu a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      padding: 6px 8px;
+      transition: background 0.2s, color 0.2s;
+      border-radius: 4px;
+    }
+    .menu a:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .cta {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #000;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s, box-shadow 0.2s;
+      box-shadow: var(--shadow);
+    }
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .hero {
+      padding: 40px 0;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: var(--text);
+    }
+    .lead {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .card {
+      background: var(--panel);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .steps {
+      counter-reset: step;
+      margin: 0;
+      padding: 0;
+    }
+    .step {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 12px;
+    }
+    .step:before {
+      counter-increment: step;
+      content: counter(step);
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      margin-right: 10px;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 24px;
+      font-size: 1rem;
+    }
+
+    .devices .device {
+      margin-bottom: 16px;
+    }
+
+    details summary {
+      cursor: pointer;
+      font-weight: 500;
+    }
+    details p {
+      margin: 8px 0 0 24px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="nav container">
+      <div class="brand">
+        <div class="brand-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24"><path d="M8 5v14l11-7-11-7Z" /></svg>
+        </div>
+        <span>My5 Activation Guide</span>
+      </div>
+
+      <div class="menu">
+        <a href="#what-is-my5">What is My5</a>
+        <a href="#checklist">Checklist</a>
+        <a href="#core-flow">Activation Steps</a>
+        <a href="#devices">Devices</a>
+        <a href="#create-account">Create Account</a>
+        <a href="#faqs">FAQs</a>
+      </div>
+
+      <a href="https://my5.tv/activate" target="_blank" rel="noopener" class="cta">Activate Now</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>How to Activate My5 on Your TV (Simple Guide)</h1>
+      <p class="lead">To activate My5 on your TV, open the app, get the activation code, and visit <strong>my5.tv/activate</strong> on any browser—sign in or register, enter the code, and your TV will be ready to stream instantly.</p>
+    </section>
+
+    <section id="what-is-my5" class="card">
+      <h2>What is My5?</h2>
+      <p>My5 is Channel 5’s free streaming service. You can watch Channel 5, 5STAR, 5USA, 5SELECT, and partner content on demand. It’s ad-supported—no subscription required.</p>
+    </section>
+
+    <section id="checklist" class="card">
+      <h2>Quick Checklist</h2>
+      <ul>
+        <li>Stable internet connection</li>
+        <li>Compatible streaming device (Smart TV, Fire Stick, Roku, Apple TV, etc.)</li>
+        <li>A free My5 account</li>
+        <li>A secondary device (phone/computer) to open <strong>my5.tv/activate</strong></li>
+      </ul>
+    </section>
+
+    <section id="core-flow" class="card">
+      <h2>The Core Activation Flow</h2>
+      <div class="steps">
+        <div class="step">Install or open the My5 app on your TV</div>
+        <div class="step">Select “Sign in / Activate” to get your activation code</div>
+        <div class="step">On another device, visit <strong>my5.tv/activate</strong></div>
+        <div class="step">Sign in (or register), then enter the code</div>
+        <div class="step">Your TV app will refresh—you’re signed in and ready to watch</div>
+      </div>
+    </section>
+
+    <section id="devices" class="card">
+      <h2>Device-by-Device Steps</h2>
+      <div class="device"><h3>Smart TV</h3><p>Install the My5 app → open it → get code → enter at <strong>my5.tv/activate</strong></p></div>
+      <div class="device"><h3>Android TV / Google TV</h3><p>Install via Play Store → open My5 → get code → enter at <strong>my5.tv/activate</strong></p></div>
+      <div class="device"><h3>Amazon Fire TV / Stick</h3><p>Search for My5 → install → open → get code → enter at <strong>my5.tv/activate</strong></p></div>
+      <div class="device"><h3>Roku</h3><p>Add the My5 channel → open → get code → enter at <strong>my5.tv/activate</strong></p></div>
+      <div class="device"><h3>Apple TV</h3><p>Install My5 from App Store → open → get code → enter at <strong>my5.tv/activate</strong></p></div>
+      <div class="device"><h3>Freeview Play / YouView</h3><p>Launch My5 → select "Activate" → get code → enter at <strong>my5.tv/activate</strong></p></div>
+    </section>
+
+    <section id="create-account" class="card">
+      <h2>How to Create a My5 Account</h2>
+      <ol>
+        <li>Go to <strong>my5.tv/activate</strong></li>
+        <li>Click "Register" or "Sign up"</li>
+        <li>Enter your name, email, and password</li>
+        <li>Confirm your email (if required)</li>
+        <li>Return to the activation page → log in → enter your TV code</li>
+      </ol>
+    </section>
+
+    <section id="faqs" class="card">
+      <h2>FAQs</h2>
+      <details>
+        <summary>Is My5 free?</summary>
+        <p>Yes—My5 is free and ad-supported.</p>
+      </details>
+      <details>
+        <summary>Do I need a TV licence?</summary>
+        <p>You only need a UK TV licence for live TV. My5 on-demand content does not require a licence.</p>
+      </details>
+      <details>
+        <summary>Can I download shows?</summary>
+        <p>Generally no—My5 focuses on streaming.</p>
+      </details>
+      <details>
+        <summary>Where should I enter the activation code?</summary>
+        <p>Always at <strong>my5.tv/activate</strong> via a browser, not directly on the TV.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <small>Original guide — not affiliated with Channel 5 or My5.</small>
+  </footer>
+</body>
+</html>
